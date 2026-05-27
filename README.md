@@ -63,7 +63,9 @@
 # 🔥 Most Used Languages
 
 <div align="center">
-
+-.net
+- c#
+  - HTML,CSS
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
 
 </div>
@@ -82,7 +84,7 @@
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:pralahadmule@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
@@ -104,13 +106,7 @@
 - Paint Fixes
 - Frame-by-frame Cleanup
 
----
 
-# ⚡ Fun Fact
-
-> “Code with logic 🎯 Create with creativity 🎨”
-
----
 
 <div align="center">
 
